@@ -19,7 +19,7 @@ macOS/Linux:
 ./setup.sh
 ```
 
-This copies `skills/`, `agents/`, and `commands/` into `~/.claude/`.
+This copies `skills/` into `~/.claude/`.
 
 ## 2. Verify the install
 
@@ -35,10 +35,9 @@ Windows (PowerShell):
 Get-ChildItem "$HOME\.claude\skills\paper-writing"
 ```
 
-You should see the skill's files listed. Do the same for `agents/` and
-`commands/` if you want to double check everything copied.
+You should see the skill's files listed.
 
-## 3. Start a paper
+## 3. Example
 
 Open Claude Code in the directory where you're working on a paper (a fresh
 directory is fine — it doesn't need to already contain a draft) and invoke:
@@ -46,26 +45,6 @@ directory is fine — it doesn't need to already contain a draft) and invoke:
 ```
 /paper-writing
 ```
-
-This walks you through a brainstorming stage that produces a `project_context.md`
-file capturing the paper's working title, target venue, core claim,
-contributions, related-work landscape, planned case study, and planned
-figures/tables. See `examples/project_context_template.md` for what a filled-out
-version of this file looks like for a representative PSE paper — use it as a
-reference for the level of detail expected, not as a file to copy verbatim.
-
-## 4. Example next steps
-
-Once `project_context.md` exists, natural next steps include:
-
-- Draft the introduction: ask Claude to draft the intro section using
-  `project_context.md` as the source of truth for the claim and contributions.
-- Run a gap analysis: `/lit-gaps` to sharpen the related-work landscape into an
-  explicit, defensible gap statement before writing more of the paper around it.
-- Search for supporting/competing literature: `/lit-search <topic>`.
-- Once you have a results section and code, run `/xray .` (code-paper-audit)
-  before trusting any number in the draft.
-- Before submission, run `/fortify <venue name>` for a full pre-submission pass.
 
 ## If a skill "isn't recognized"
 
