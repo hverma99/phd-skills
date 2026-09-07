@@ -10,29 +10,18 @@ directly; don't improvise a different convention.
 Apply via Home → Styles in Word. Cambria is the default font everywhere
 except equations.
 
-| Style | Used for | Font (pts) | Line spacing | Paragraph spacing | Keep with next? |
-|---|---|---|---|---|---|
-| `CTM STY` | Main text | 11 | 16 pts exact | 6 pts before | No |
-| `M.Title` | Title | 16 | single | — | Yes |
-| `M.1st` | 1st-level heading | 14 | single | 18 pts before | Yes |
-| `M.2nd` | 2nd-level heading | 12 | single | 12 pts before | Yes |
-| `M.3rd` | 3rd-level heading | 12 | single | 6 pts before | Yes |
-| `M.Eqn` | Equations | 11 | single | 6 pts before & after | No |
-| `M.Fig` | Figures | — | single | 12 pts before | Yes |
-| `M.Fig.c` | Figure captions | 10 | single | 12 pts after | No |
-| `M.Table` | Tables | — | single | — | No |
-| `M.Tbl.c` | Table captions | 10 | single | 12 pts before | Yes |
-
-Notes:
-- After applying `M.Tbl.c`, manually bold the "Table xx" label — the style
-  doesn't do this automatically.
-- Figure/table/equation numbers must come from Word's native **Insert
-  Caption** and **Cross-reference** fields, not manually typed text ("Figure
-  3"). A manually typed reference silently desyncs the moment a figure gets
-  reordered or deleted; a field reference updates itself. Treat any
-  manually-typed "Figure N" / "Table N" / "Eq. (N)" found during editing as a
-  defect to fix, the same way the old LaTeX-era gate flagged a dangling
-  `\ref{}`.
+| Style     | Used for            | Font (pts) | Line spacing    | Paragraph spacing     | Keep with next?  |
+|:----------|:--------------------|:----------:|:---------------:|:---------------------:|:----------------:|
+| `CTM STY` | Main text           |     11     | 16 pts exact    | 6 pts before          |       No         |
+| `M.Title` | Title               |     16     | single          | —                     |       Yes        |
+| `M.1st`   | 1st-level heading   |     14     | single          | 18 pts before         |       Yes        |
+| `M.2nd`   | 2nd-level heading   |     12     | single          | 12 pts before         |       Yes        |
+| `M.3rd`   | 3rd-level heading   |     12     | single          | 6 pts before          |       Yes        |
+| `M.Eqn`   | Equations           |     11     | single          | 6 pts before & after  |       No         |
+| `M.Fig`   | Figures             |     —      | single          | 12 pts before         |       Yes        |
+| `M.Fig.c` | Figure captions     |     10     | single          | 12 pts after          |       No         |
+| `M.Table` | Tables              |     —      | single          | —                     |       No         |
+| `M.Tbl.c` | Table captions      |     10     | single          | 12 pts before         |       Yes        |
 
 ## Notation convention for equations
 
