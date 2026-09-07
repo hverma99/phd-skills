@@ -8,9 +8,6 @@
     $HOME\.claude\skills, $HOME\.claude\agents, and $HOME\.claude\commands
     respectively, creating the target directories if needed.
 
-    This script does NOT touch hooks\ or any settings.json. Hooks are
-    optional and documented in hooks\README.md — wire them in yourself
-    (ideally via the `update-config` Claude Code skill) if you want them.
 #>
 
 $ErrorActionPreference = 'Stop'
@@ -61,6 +58,3 @@ Install-Component -Name 'commands' -SourceDir $SourceCommands -TargetDir $Target
 
 Write-Host ""
 Write-Host "Done. Skills, agents, and commands are installed under $ClaudeHome."
-Write-Host "NOTE: hooks/ was NOT installed and settings.json was NOT modified."
-Write-Host "Hooks are optional -- see hooks\README.md if you want to wire them in"
-Write-Host "(prefer the 'update-config' Claude Code skill over hand-editing settings.json)."

@@ -19,8 +19,7 @@ macOS/Linux:
 ./setup.sh
 ```
 
-This copies `skills/`, `agents/`, and `commands/` into `~/.claude/`. Hooks are
-not installed by this step — see `hooks/README.md` if you want those.
+This copies `skills/`, `agents/`, and `commands/` into `~/.claude/`.
 
 ## 2. Verify the install
 

@@ -38,21 +38,6 @@ than arbitrary:
   there's exactly one place (the skill) where the actual logic is written and
   maintained.
 
-## Why hooks are opt-in, not auto-installed
-
-`setup.ps1` and `setup.sh` only copy `skills/`, `agents/`, and `commands/` into
-`~/.claude/`. They deliberately do not touch `hooks/` or any `settings.json`.
-Hooks require editing a global, shared configuration file that affects every
-Claude Code session on the machine, not just work done inside this repo's
-skills. Auto-installing a hook via a setup script would mean a `git clone` +
-one script run silently changes global behavior (e.g., blocking certain Bash
-commands) without the user having reviewed and consciously opted into that. A
-hook is exactly the kind of change that should go through deliberate review —
-via the `update-config` Claude Code skill, which understands the current
-`settings.json` schema and won't clobber other hooks or permissions already
-configured — rather than being a side effect of installing the rest of this
-repo.
-
 ## Inspired-by, in more detail
 
 This repo contains **no verbatim text copied from any of the four source

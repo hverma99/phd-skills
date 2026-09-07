@@ -53,8 +53,6 @@ macOS/Linux:
 ```
 
 Either script copies `skills/`, `agents/`, and `commands/` into `~/.claude/`.
-Hooks are **not** installed by these scripts — see `hooks/README.md` if you
-want those wired in.
 
 ## Contents
 

@@ -5,10 +5,6 @@
 # $HOME/.claude/skills, $HOME/.claude/agents, and $HOME/.claude/commands
 # respectively, creating the target directories if needed.
 #
-# This script does NOT touch hooks/ or any settings.json. Hooks are optional
-# and documented in hooks/README.md -- wire them in yourself (ideally via the
-# `update-config` Claude Code skill) if you want them.
-
 set -euo pipefail
 
 # Location-independent: resolve everything relative to this script's own
@@ -52,6 +48,3 @@ install_component "commands" "$SOURCE_COMMANDS" "$TARGET_COMMANDS"
 
 echo ""
 echo "Done. Skills, agents, and commands are installed under ${CLAUDE_HOME}."
-echo "NOTE: hooks/ was NOT installed and settings.json was NOT modified."
-echo "Hooks are optional -- see hooks/README.md if you want to wire them in"
-echo "(prefer the 'update-config' Claude Code skill over hand-editing settings.json)."
