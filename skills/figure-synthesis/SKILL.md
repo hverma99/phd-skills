@@ -37,19 +37,19 @@ one-paragraph spec than a finished diagram.
 
 ## Step 2 — Generate
 
-Prefer TikZ (or pgfplots for anything with an axis) for LaTeX-native output,
-since it typesets consistently with the paper's fonts and math, and it's
-well-suited to the box-and-arrow structure of process flow diagrams,
-superstructures, and pipeline schematics:
+**Known gap:** this step still assumes a LaTeX/TikZ workflow. Papers are
+actually drafted in Word using the Maravelias template
+(`skills/paper-writing/maravelias_format.md`), which has no TikZ equivalent —
+diagrams need to be built in a separate tool (PowerPoint, Visio, draw.io) and
+inserted as images under the `M.Fig`/`M.Fig.c` styles. This step needs a
+Word-oriented rework; treat the TikZ-specific guidance below as aspirational
+until that happens.
 
-- Use `tikz` libraries suited to the content: `positioning` and `arrows.meta`
-  for general box-and-arrow layouts, `chains` for linear pipelines (e.g. a PINN
-  forward pass into its loss terms), `calc` for precise superstructure stream
-  routing.
-- Match notation to the formulation section exactly (see
-  `skills/paper-writing/author_profile/field_defaults_pse.md`) — a stream
-  labeled \(F_3\) in the figure must correspond to \(F_3\) in the equations,
-  not an unlabeled or renamed version of it.
+- Match notation to the formulation section exactly, per the bold/italic
+  set-variable-parameter convention in
+  `skills/paper-writing/maravelias_format.md` — a stream labeled \(F_3\) in
+  the figure must correspond to \(F_3\), styled the same way, in the
+  equations, not an unlabeled or differently-styled version of it.
 - Keep visual encoding consistent across figures in the same paper: if dashed
   lines mean "candidate connection" in one superstructure figure, they should
   mean the same thing in every other figure in the paper, not be repurposed.
@@ -60,9 +60,8 @@ superstructures, and pipeline schematics:
 
 ## Step 3 — Critique
 
-Before the figure goes into the paper, check it against
-`skills/paper-writing/author_profile/gate_semantic.md`'s figure-quality rules
-(S16-S18):
+Before the figure goes into the paper, check it against these three
+figure-quality rules:
 
 - **One message.** Does the finished figure still communicate the single
   message from the spec, or did adding every element from the checklist bury

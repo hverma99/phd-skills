@@ -1,126 +1,148 @@
 ---
 name: paper-writing
-description: Disciplined pipeline for drafting, structuring, and polishing a research paper or thesis chapter — brainstorming through submission-ready compression. Use when starting a new paper, drafting a section, reviewing a draft for style/consistency, or compressing to a page limit.
+description: Drafts and edits PSE/ChemE papers in Word using the Maravelias group template, applying the Gopen & Swan clarity/cohesion framework (subject-verb distance, nominalizations, old-before-new information flow, passive voice) as the editing lens. Use when starting a new paper, drafting a section, or editing a draft for clarity and conciseness.
 ---
 
 # Paper Writing
 
-A five-stage pipeline for taking a paper from a rough idea to a submission-ready
-draft. The stages are meant to be run roughly in order, but you will loop back —
-especially between drafting and integration — as the paper's actual content
-sharpens your understanding of what it's arguing.
+Drafting and editing for PSE/ChemE papers written in Word using the
+Maravelias group template (`maravelias_format.md`). The editing lens is the
+Gopen & Swan framework for scientific writing clarity — not an invented
+rulebook, but the same four-problems/four-fixes framework taught in Duke's
+Scientific Writing Workshop (Nathan Sheffield, Duke IGSP, based on Gopen &
+Swan, *The Science of Scientific Writing*, 1990). Apply it as a mechanical
+lens on every paragraph, not as background theory to keep in mind.
 
-The pipeline exists because papers in this field fail less often from bad
-science than from bad sequencing: writing the introduction before the results
-are final, skipping a consistency pass so notation drifts across sections, or
-compressing prose by deleting content instead of restructuring it. Each stage
-below has a specific failure mode it's designed to prevent.
+## Pipeline (condensed)
 
-## Stage 1 — Brainstorming
+1. **Scope it before drafting.** In a sentence or two each: what claim is
+   this paper/section making, what evidence in the paper backs it, what's the
+   target venue/section and rough length. Don't start prose without this —
+   it's the cheapest place to catch an unsupported claim or a missing result.
+2. **Draft.** Formulation/methodology first (most stable notation), then
+   results from the actual numbers, then related work, then the
+   introduction (rewritten once results are known — a first-pass intro
+   written before results exist routinely over- or under-claims), then the
+   abstract (assembled last from the finished introduction and results).
+3. **Edit** every paragraph against the Four Problems / Four Fixes below.
+4. **Check formatting and notation** against `maravelias_format.md` — styles
+   applied correctly, captions/cross-references are Word fields not typed
+   text, set/variable/parameter styling consistent.
+5. **Compress** toward the target length using the operations below.
 
-Before opening the editor, work through `brainstorming_guide.md`. It's a set of
-~25-30 questions grouped into phases (motivation, contribution, technical
-approach, evaluation design, positioning, logistics) that force you to commit
-to decisions you'd otherwise make implicitly and inconsistently while drafting.
+## The editing lens: Four Problems
 
-The output is a `project_context.md` file for this specific paper — not a
-generic template, but the actual answers: what the claims are, what the
-contributions are, the target venue and page budget, what related work you're
-positioning against, and what figures/tables you plan to build the results
-around. Keep this file next to the manuscript. Every later session — yours or
-an agent's — should read it before touching the draft, so decisions made in
-week 1 don't get silently overwritten in week 6.
+Not the complexity of the topic — these four things are what actually make
+scientific prose hard to read.
 
-## Stage 2 — Architecture
+**1. Subject and verb too far apart.** Readers expect the doer of an action
+right next to the action itself. A long, clause-modified subject ("The
+assumptions that X, that Y, and that Z... represent oversimplifications")
+buries the verb so far past the subject that the reader has to hold the
+whole subject in memory before finding out what it does.
 
-Turn `project_context.md` into a section outline before writing prose:
+**2. Nominalizations standing in for verbs.** A nominalization is an action
+expressed as a noun instead of a verb ("the assumption," "an
+oversimplification" instead of "assumes," "oversimplifies"). Readers expect
+actions in verbs; burying the real action in a noun phase makes the sentence
+do more work to parse. Nominalizations aren't always wrong — one used to
+summarize the action of the *previous* sentence is a legitimate linking
+device ("We analyzed the data with regression and clustering. This analysis
+revealed..."). The defect is using a nominalization to introduce a *new*
+action rather than to refer back to one already stated.
 
-- **Claim-to-section mapping.** Every contribution claimed in the introduction
-  needs a home — a specific section and, ideally, a specific figure or table —
-  where it gets substantiated. If a claim has no assigned home, either cut the
-  claim or add the section.
-- **Figure/table plan.** List every planned figure and table with its one-line
-  message before generating any of them (see `skills/figure-synthesis` for
-  non-data figures). A figure without a predetermined message becomes a figure
-  nobody can write a caption for.
-- **Page budget allocation.** Split the venue's page limit across sections
-  proportional to their argumentative weight, not proportional to how much
-  work they took. A case study that took three months of solver runs may still
-  deserve less space than the problem formulation if the formulation is the
-  actual contribution.
+**3. Poor flow — old information not placed first.** A cohesive sentence
+opens with something the reader already knows (from the previous sentence or
+general context) and closes with the new information it's contributing.
+Violating this — opening with an unfamiliar idea, or ending on a
+backward-linking detail — breaks the chain a reader uses to follow an
+argument across sentences and paragraphs.
 
-## Stage 3 — Section Drafting
+**4. Passive voice used without regard to the above.** Passive voice is not
+inherently unscientific, and most journals' actual guidance is narrower than
+"never use passive": use passive when it's what puts old information first
+("The proposed method was compared against three baselines" — reader already
+knows what "the proposed method" is) and active when the old information is
+the actor ("We compared the proposed method against three baselines"). The
+defect is defaulting to passive out of habit rather than choosing voice
+based on which word needs to lead the sentence.
 
-Draft in this order, not in reading order:
+## The fix: Four Techniques
 
-1. **Draft-0 Introduction.** A rough, disposable pass — just enough to orient
-   yourself and any collaborators. It will be wrong in places; that's fine.
-2. **Problem Formulation / Methodology.** This is usually the most stable part
-   of a PSE optimization paper — the model, the decision variables, the
-   constraint structure, the PINN architecture — and drafting it early gives
-   you fixed notation to draft everything else against.
-3. **Case Study / Results.** Write this from the actual numbers, figures, and
-   solver logs, not from what you expected to find. Report what happened,
-   including negative or partial results.
-4. **Related Work.** Easier to position honestly once you know exactly what
-   your method does and does not achieve.
-5. **Final Introduction.** Rewritten from scratch against the real results and
-   related work. You cannot write a sharp introduction before you know what
-   the paper actually shows — a Draft-0 introduction written on hope routinely
-   claims things the results don't support, or undersells things they do.
-6. **Abstract.** Written last, compressed from the final introduction and the
-   results section. It is the most-read part of the paper and should be
-   assembled, not drafted fresh.
+Applied in this order tends to work best — omitting words first often
+removes the nominalization or passive construction that the later steps
+would otherwise have to fix.
 
-Every edit made during drafting should be checked against
-`author_profile/gate_mechanical.md` — it's fast and mechanical enough to run
-after every section, not just at the end.
+1. **Omit unnecessary words.** "It is absolutely vital that we..." →
+   "We must..."; "There were five instances that failed to converge..." →
+   "Five instances failed to converge."
+2. **Put actions in verbs.** Find nominalizations and convert them unless
+   they're doing legitimate back-reference work (see Problem 2). "The
+   quantification of the gap was performed" → "We quantified the gap."
+3. **Place verbs near subjects.** Rewrite a long, clause-modified subject so
+   the verb follows immediately, moving the modifying clauses after: "DNA in
+   repeat regions or with long homopolymer runs causes sequencing errors" →
+   "DNA causes sequencing errors when it is in repeat regions or has long
+   homopolymer runs."
+4. **Put familiar information first.** Reorder or reword each sentence so it
+   opens with what the previous sentence already established and closes with
+   the new contribution. Self-check: highlight the subject of every sentence
+   in a paragraph — if the subjects jump between unrelated things instead of
+   tracking the paragraph's actual topic, the paragraph needs reordering,
+   not just word-level polish.
 
-## Stage 4 — Integration
+### PSE-domain examples
 
-Once every section has a full draft, do a cross-section consistency pass
-before polishing prose further:
+- Before: "The optimality gap reported by the solver being under 2% is a
+  result of the tightened bound." → After: "The tightened bound reduced the
+  solver's reported optimality gap below 2%." (nominalization → verb,
+  familiar-first)
+- Before: "A significant reduction in specific energy consumption was
+  achieved by the optimized network configuration." → After: "The optimized
+  network reduced specific energy consumption by 14%." (passive without
+  reason → active, unnecessary words cut, vague claim made specific)
+- Before: "The assumption that the feed composition remains constant across
+  all operating points is an oversimplification of the actual process
+  variability." → After: "Assuming constant feed composition across all
+  operating points oversimplifies the process's actual variability."
+  (nominalization → verb, subject-verb distance reduced)
 
-- Notation is identical everywhere the same quantity appears (a symbol defined
-  in the formulation section is not silently redefined in the case study).
-- The symbol table (if the venue/paper has one) matches actual usage in the
-  text — no symbols used but not listed, no symbols listed but not used.
-- Terminology is consistent (don't call the same object a "module" in one
-  section and a "unit" in another).
-- Figure and table numbering is continuous, and every cross-reference
-  (`Fig. 3`, `Table 2`) points at a label that exists.
+## Compression (toward a target length)
 
-This is also the point to run the full `red_team_protocol.md` pass — a cold,
-adversarial read of the whole draft — rather than only spot-checking sections
-in isolation.
+Compress by restructuring, not deleting — say the same thing in less space,
+not less. In order of how often each applies:
 
-## Stage 5 — Compression
+1. Collapse a bulleted list of short parallel items into prose, unless items
+   need independent later reference or parallelism itself carries meaning.
+2. Cut throat-clearing openers ("It is important to note that X has a
+   significant effect on Y" → "X significantly affects Y").
+3. Merge a stated result with its immediately-restated interpretation into
+   one sentence.
+4. Replace a step-by-step derivation walkthrough with a pointer to an
+   appendix or supporting information; keep only the result and its role.
+5. Tighten every figure/table caption to its single message — not a
+   restatement of axis labels or methodology already in the text.
+6. Drop repeated re-explanations of a standard tool/method after its first
+   mention (don't re-define Pyomo or IPOPT every time they're named again).
 
-Once the draft is complete and internally consistent, compress it toward the
-venue's page or word budget using the operations in
-`author_profile/compression_patterns.md`. Compression is restructuring, not
-deletion: the goal is to say the same thing in less space, not to say less.
-Re-run `gate_mechanical.md` after compression — cutting sentences is a common
-source of new inconsistencies (dangling cross-references, orphaned notation
-that was only defined in a sentence you just removed).
+## Formatting and notation
 
-## Before Submission
+Every draft should conform to `maravelias_format.md` before being considered
+done: correct Word styles applied, every figure/table/equation reference a
+live Word field rather than typed text, and set/variable/parameter styling
+consistent across every equation in the document.
 
-Run the full red-team pass (`red_team_protocol.md`) one more time on the final
-compressed draft. It applies both gates:
+## Collaboration
 
-- `author_profile/gate_mechanical.md` — fast, rule-based, and gate-able by
-  grep. Run this constantly.
-- `author_profile/gate_semantic.md` — slower, requires actual reader judgment
-  (does the abstract's claim match the results, does every figure carry one
-  message). Run this before any submission or major revision, not on every
-  edit.
+Use Word's Track Changes for any edit pass on a draft that already has
+co-author input, and margin Comments for anything that needs a decision
+rather than a silent edit. Keep a simple version-naming convention
+(`manuscript_vN_<initials>.docx`) so it's unambiguous which copy is current
+when multiple people are editing.
 
-## Domain Defaults
+## Known gap
 
-`author_profile/field_defaults_pse.md` holds this project's conventions for
-notation, DAE-constrained formulations, PINN loss-term naming, solver
-reporting, and venue-specific quirks (AIChE Journal, Computers & Chemical
-Engineering, ESCAPE, FOPAM). It is intentionally a living document — edit it
-as your conventions evolve or as a new venue imposes new constraints, rather
-than treating it as fixed policy.
+Citation/bibliography checking elsewhere in this repo (`bibliography-auditor`
+agent, `/factcheck` command) assumes a `.bib` file, which doesn't apply to a
+Word-drafted paper using EndNote or Zotero. That needs a separate pass — not
+addressed by this skill.

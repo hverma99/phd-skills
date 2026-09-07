@@ -60,7 +60,7 @@ Either script copies `skills/`, `agents/`, and `commands/` into `~/.claude/`.
 
 | Skill | Description |
 |---|---|
-| `paper-writing` | Staged workflow for drafting a PSE/ChemE paper, from brainstorming through submission-ready prose. |
+| `paper-writing` | Drafts and edits PSE/ChemE papers in Word (Maravelias template), using the Gopen & Swan clarity/cohesion framework. |
 | `figure-synthesis` | Workflow for designing and generating publication-quality figures/tables from results. |
 | `literature-search` | Structured search workflow for finding and triaging relevant prior work. |
 | `literature-gaps` | Workflow for mapping a literature landscape and identifying the specific gap a paper fills. |
@@ -110,10 +110,11 @@ Either script copies `skills/`, `agents/`, and `commands/` into `~/.claude/`.
 
 ## Customize
 
-Writing style, tone defaults, and venue-specific formatting expectations live
-in `skills/paper-writing/author_profile/`. Edit that as your preferences and
-target venues evolve — it's the one place meant to accumulate personal
-customization rather than being treated as fixed reference content.
+The editing lens (Gopen & Swan's four problems/four fixes) lives in
+`skills/paper-writing/SKILL.md`; exact Word styles and the group's
+set/variable/parameter notation convention live in
+`skills/paper-writing/maravelias_format.md`. Edit the latter as venue or
+group conventions evolve — it's reference data, not fixed policy.
 
 ## License
 

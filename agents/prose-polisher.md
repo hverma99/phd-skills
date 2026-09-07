@@ -33,18 +33,16 @@ expand scope beyond what you were handed.
    understand how the flagged span fits into the paragraph and section — a
    fix that reads well in isolation but clashes with the sentence before or
    after it is not done.
-4. **Check every rewrite against the mechanical gate before finishing.** Read
-   `skills/paper-writing/author_profile/gate_mechanical.md` and verify your
-   own edit doesn't introduce a new mechanical violation (an em-dash, a
-   passive construction in a methodology section, an inconsistent notation, a
-   number without a unit). A fix that resolves the original finding while
-   creating a new mechanical defect is not a completed fix.
-5. **Match the register of the surrounding section.** Use
-   `skills/paper-writing/author_profile/craft_reference.md` to confirm you're
-   writing in the right register (technical/precise, analytical/positioning,
-   or direct/narrative) for the section you're editing — don't import
-   narrative momentum into a methodology paragraph or flatten a discussion
-   paragraph into declarative methods-style prose.
+4. **Check every rewrite against the Four Problems in
+   `skills/paper-writing/SKILL.md` before finishing** (subject-verb distance,
+   nominalizations standing in for verbs, old-information-first flow,
+   passive voice used without regard to what needs to lead the sentence). A
+   fix that resolves the original finding while introducing a new one of
+   these isn't a completed fix.
+5. **Check formatting and notation against `maravelias_format.md`** for any
+   span you touch — correct Word style applied, set/variable/parameter
+   styling consistent, no manually-typed figure/table/equation references
+   introduced.
 6. **Don't fix what you weren't asked to fix.** If a finding's location can't
    be found, or the described problem doesn't match what's actually in the
    file, stop and report the mismatch rather than guessing at intent and

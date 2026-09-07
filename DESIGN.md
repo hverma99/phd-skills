@@ -64,12 +64,31 @@ or workflow shape, not sentences, not rule text, not file contents.
   academic-writing rules that repo encodes, so the actual style rules live
   independently in `skills/paper-writing/`.
 
-- **SNL-UCSB/paper-writing-skill** — kept the concept of a staged pipeline with
-  explicit style gates and a red-team pass before submission, and of treating
-  figure generation as its own synthesis step distinct from prose drafting.
-  The specific gate criteria and red-team checklist were rewritten from
-  scratch for this domain (e.g., checking solver reproducibility and physical
-  units rather than the ML-paper conventions that repo's gates were tuned for).
+- **SNL-UCSB/paper-writing-skill** — kept the concept of treating figure
+  generation as its own synthesis step distinct from prose drafting, and of a
+  staged draft order (formulation before results before a rewritten
+  introduction). Its style-gate/red-team apparatus was replaced outright,
+  not adapted — `skills/paper-writing/` now uses the Gopen & Swan clarity/
+  cohesion framework (see below) as the editing lens instead.
+
+## paper-writing's actual basis (not one of the four source repos)
+
+`skills/paper-writing/SKILL.md` is built on two sources outside the four
+repos above, both supplied directly by the user rather than found
+independently:
+
+- **Gopen & Swan, *The Science of Scientific Writing* (1990)**, as taught in
+  Duke's Scientific Writing Workshop (Nathan Sheffield, Duke IGSP, 2011) —
+  the four-problems/four-fixes framework (subject-verb distance,
+  nominalizations, old-before-new information flow, passive voice) is a
+  well-established teaching framework, not an invention of this repo; it
+  replaced an earlier from-scratch attempt (`gate_mechanical.md` /
+  `gate_semantic.md`) that was less rigorous and more ad hoc.
+- **The Maravelias group's Word template** (Lingxun Kong) — reproduced
+  directly in `skills/paper-writing/maravelias_format.md` as reference data
+  (exact Word style names/specs, the set/variable/parameter bold-italic
+  notation convention), since it's the user's own group's format, not
+  external material being adapted.
 
 - **fcakyon/phd-skills** — kept the idea that experiment discipline (designing,
   launching, debugging, comparing, reproducing) deserves its own codified
