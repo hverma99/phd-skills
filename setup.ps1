@@ -1,19 +1,14 @@
 #Requires -Version 5.1
 <#
 .SYNOPSIS
-    Installs this repo's skills, agents, and commands into ~/.claude/.
+    Installs this repo's skills into ~/.claude/ (global claude directory).
 
 .DESCRIPTION
-    Copies skills\*, agents\*, and commands\* from this repo into
-    $HOME\.claude\skills, $HOME\.claude\agents, and $HOME\.claude\commands
-    respectively, creating the target directories if needed.
-
+    Copies skills\* from this repo into
+    ~\.claude\skills
 #>
 
 $ErrorActionPreference = 'Stop'
-
-# Location-independent: resolve everything relative to this script's own
-# directory rather than assuming a fixed install path.
 $RepoRoot = $PSScriptRoot
 
 $ClaudeHome = Join-Path $HOME '.claude'
