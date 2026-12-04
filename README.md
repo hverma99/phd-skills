@@ -3,7 +3,7 @@
 Claude Code Skills for PSE/ChemE PhD academic workflows: drafting and
 editing papers, cover letters, literature reviews, response-to-reviewers
 documents, and committee/DOE reports — plus a general-purpose coding-hygiene
-skill.
+skill and a job-search pipeline.
 
 ## Skills
 
@@ -19,6 +19,23 @@ skill.
 `skills/_shared/` holds reference material shared across skills, e.g.
 [`maravelias_format.md`](skills/_shared/maravelias_format.md) (Word styles and
 notation conventions used by `paper-writing` and `response-to-reviewers`).
+
+### Job search
+
+A three-step pipeline that runs in order: find postings, tailor a resume for
+each, then apply.
+
+| Skill | Use for |
+|:------|:--------|
+| [`job-search`](skills/job-search/SKILL.md) | Finding new OR/optimization and process-modeling postings, screening each on its full description, and logging keepers in `jobApplications.xlsx` |
+| [`resume-tailor`](skills/resume-tailor/SKILL.md) | Building a job-specific, exactly-2-page version of the LaTeX resume for each tracker row that needs one |
+| [`apply-assist`](skills/apply-assist/SKILL.md) | Filling applications one at a time from the tracker, with a review and an explicit yes before every submit |
+
+These three are written for the Claude desktop app's device bridge, not the
+Claude Code CLI, and are personal: they hard-code the `Job Applications`
+folder and its criteria. They also depend on helpers that live in that folder
+and are not in this repo (`tools/tracker.py`, `tools/cloud_compile.sh`,
+`tools/texshim/`, `applicant-profile.md`).
 
 ## Install
 
