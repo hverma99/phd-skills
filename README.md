@@ -3,7 +3,7 @@
 Claude Code Skills for PSE/ChemE PhD academic workflows: drafting and
 editing papers, cover letters, literature reviews, response-to-reviewers
 documents, and committee/DOE reports — plus a general-purpose coding-hygiene
-skill and a job-search pipeline.
+skill, a Della cluster skill, and a job-search pipeline.
 
 ## Skills
 
@@ -15,10 +15,15 @@ skill and a job-search pipeline.
 | [`literature-review`](skills/literature-review/SKILL.md) | Systematic literature search, synthesis, and gap analysis |
 | [`report-writing`](skills/report-writing/SKILL.md) | Thesis committee memos, prelim/proposal documents, DOE quarterly reports |
 | [`code-skill`](skills/code-skill/SKILL.md) | General behavioral guidelines for writing/editing code with an LLM |
+| [`connect-della`](skills/connect-della/SKILL.md) | Opening one Duo-authenticated SSH session to Princeton's Della cluster, then pushing code and submitting, monitoring, and collecting SLURM jobs through it |
 
 `skills/_shared/` holds reference material shared across skills, e.g.
 [`maravelias_format.md`](skills/_shared/maravelias_format.md) (Word styles and
 notation conventions used by `paper-writing` and `response-to-reviewers`).
+
+`connect-della` bundles [`scripts/della.sh`](skills/connect-della/scripts/della.sh),
+which is set up for one Windows machine: it expects an SSH host alias `della`,
+the Anaconda MSYS bash, and the `/scratch/gpfs/MARAVELIAS/Harshit` base folder.
 
 ### Job search
 
