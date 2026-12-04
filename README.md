@@ -56,9 +56,12 @@ macOS/Linux:
 ./setup.sh
 ```
 
-This copies `skills/` into `~/.claude/skills/`. See
-[docs/getting-started.md](docs/getting-started.md) for verification steps and
-troubleshooting.
+This copies `skills/` into `~/.claude/skills/`. For how to use the skills in
+Claude Code and the Claude apps, see Section 10 of the group's AI Usage
+Handbook (`Handbook.docx`) in the
+[AI Usage folder](https://drive.google.com/drive/folders/1kUwltm2TZ_6-ZVP84zZdFtsfkmFrRAaM)
+on the group shared Drive (group members only). The same folder holds the
+introductory seminar slides under `Using AI tools`.
 
 ## License
 
