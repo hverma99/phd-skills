@@ -2,8 +2,9 @@
 
 Claude Code Skills for PSE/ChemE PhD academic workflows: drafting and
 editing papers, cover letters, literature reviews, response-to-reviewers
-documents, and committee/DOE reports — plus a general-purpose coding-hygiene
-skill, a Della cluster skill, and a job-search pipeline.
+documents, proof checks, advisor-meeting slides, and committee/DOE reports —
+plus a general-purpose coding-hygiene skill, a Della cluster skill, and a
+job-search pipeline.
 
 ## Skills
 
@@ -12,14 +13,21 @@ skill, a Della cluster skill, and a job-search pipeline.
 | [`paper-writing`](skills/paper-writing/SKILL.md) | Drafting/editing PSE/ChemE papers in Word (Maravelias group template), using the Gopen & Swan clarity framework |
 | [`cover-letter`](skills/cover-letter/SKILL.md) | The pitch/motivation letter for a manuscript's first submission |
 | [`response-to-reviewers`](skills/response-to-reviewers/SKILL.md) | Point-by-point rebuttals and revision cover letters |
+| [`proof-review`](skills/proof-review/SKILL.md) | Comparing a typeset journal proof (ProofCentral or PDF) against the accepted manuscript and reporting every discrepancy |
 | [`literature-review`](skills/literature-review/SKILL.md) | Systematic literature search, synthesis, and gap analysis |
 | [`report-writing`](skills/report-writing/SKILL.md) | Thesis committee memos, prelim/proposal documents, DOE quarterly reports |
+| [`ppt-advisor`](skills/ppt-advisor/SKILL.md) | Advisor-meeting slides on the Maravelias group template, with every number checked against the project's tables |
 | [`code-skill`](skills/code-skill/SKILL.md) | General behavioral guidelines for writing/editing code with an LLM |
 | [`connect-della`](skills/connect-della/SKILL.md) | Opening one Duo-authenticated SSH session to Princeton's Della cluster, then pushing code and submitting, monitoring, and collecting SLURM jobs through it |
 
 `skills/_shared/` holds reference material shared across skills, e.g.
 [`maravelias_format.md`](skills/_shared/maravelias_format.md) (Word styles and
 notation conventions used by `paper-writing` and `response-to-reviewers`).
+
+`ppt-advisor` bundles the group template
+([`assets/group_template.pptx`](skills/ppt-advisor/assets/group_template.pptx))
+and Python helpers in `scripts/` that need `python-pptx`; rendering figures
+needs `pdftoppm` and exporting slide images needs PowerPoint.
 
 `connect-della` bundles [`scripts/della.sh`](skills/connect-della/scripts/della.sh),
 which is set up for one Windows machine: it expects an SSH host alias `della`,
